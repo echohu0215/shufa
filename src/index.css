@@ -17,7 +17,7 @@
 }
 
 html, body {
-  font-family: 'STKaiti', 'KaiTi', '楷体', 'Noto Serif SC', serif;
+  font-family: 'Kuriyamakouchi', 'STKaiti', 'KaiTi', '楷体', 'Noto Serif SC', serif;
   background: linear-gradient(135deg, #f5f0e6 0%, #e8e0d0 100%);
   color: var(--primary-color);
   line-height: 1.6;

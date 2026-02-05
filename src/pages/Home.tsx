@@ -66,7 +66,7 @@ export default function Home() {
         <h2>传世名作</h2>
         <div className="featured-works">
           {featuredWorks.map((work) => (
-            <div key={work.id} className="work-card">
+            <Link key={work.id} className="work-card" to={`/gallery/${work.id}`}>
               <div className="work-preview">
                 <span className="work-char">{work.title[0]}</span>
               </div>
@@ -75,7 +75,7 @@ export default function Home() {
                 <p className="work-author">{work.author}</p>
                 <span className="work-style">{work.style}</span>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
         <Link to="/gallery" className="view-more">查看更多作品 →</Link>

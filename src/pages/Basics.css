@@ -39,7 +39,7 @@
   font-size: 3.5rem;
   margin-bottom: 20px;
   font-weight: 700;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   position: relative;
   z-index: 1;
@@ -88,7 +88,7 @@
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
 }
 
 .basics-tab::before {
@@ -184,7 +184,7 @@
   margin-bottom: 12px;
   color: #8b4513;
   font-weight: 700;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -285,7 +285,7 @@
   margin-bottom: 16px;
   color: #8b4513;
   font-weight: 700;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   display: flex;
   align-items: center;
   gap: 12px;

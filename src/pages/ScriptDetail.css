@@ -46,7 +46,7 @@
 }
 
 .script-char-display {
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   font-size: 120px;
   color: #8b4513;
   text-shadow: 4px 4px 8px rgba(139, 69, 19, 0.2);
@@ -54,7 +54,7 @@
 }
 
 .script-title-group h1 {
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   font-size: 3rem;
   color: #8b4513;
   margin: 0 0 12px 0;
@@ -91,7 +91,7 @@
 }
 
 .script-section h2 {
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   font-size: 1.6rem;
   color: #8b4513;
   margin-bottom: 24px;
@@ -197,7 +197,7 @@
 }
 
 .work-title {
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   font-size: 1.2rem;
   color: #8b4513;
   font-weight: 600;
@@ -230,7 +230,7 @@
 }
 
 .script-navigation h3 {
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   font-size: 1.4rem;
   color: #8b4513;
   margin-bottom: 20px;
@@ -263,7 +263,7 @@
 }
 
 .nav-char {
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   font-size: 1.5rem;
   color: #8b4513;
 }

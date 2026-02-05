@@ -59,7 +59,7 @@
   padding: 0.5rem 1rem;
   border-radius: 4px;
   transition: all 0.3s ease;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   position: relative;
   overflow: hidden;
 }

@@ -13,7 +13,7 @@
   font-size: 3rem;
   color: #d4af37;
   margin-bottom: 1rem;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   letter-spacing: 0.2em;
 }
 
@@ -61,7 +61,7 @@
 .master-char {
   font-size: 4rem;
   color: #d4af37;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
   text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
 }
 
@@ -77,7 +77,7 @@
   color: #e0e0e0;
   font-size: 1.5rem;
   margin-bottom: 0.75rem;
-  font-family: 'STKaiti', 'KaiTi', serif;
+  font-family: 'Kuriyamakouchi','STKaiti', 'KaiTi', '楷体', serif;
 }
 
 .master-tags {
