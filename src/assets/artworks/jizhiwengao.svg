@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf8f5"/>
+      <stop offset="100%" style="stop-color:#f5ebe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" font-family="'STKaiti', 'KaiTi', serif" font-size="36" font-weight="bold" fill="#1a1a1a">祭侄文稿</text>
+  <text x="400" y="90" text-anchor="middle" font-family="'STKaiti', 'KaiTi', serif" font-size="18" fill="#666">颜真卿 · 唐代 · 行书</text>
+  <g font-family="'STKaiti', 'KaiTi', serif" font-size="18" fill="#333">
+    <text x="60" y="140">维乾元元年。岁次戊戌。九月。庚午朔。三日壬申。</text>
+    <text x="60" y="175">第十三叔。银青光禄大夫。使持节蒲州诸军事。</text>
+    <text x="60" y="210">蒲州刺史。上轻车都尉。丹阳县开国侯真卿。</text>
+    <text x="60" y="245">以清酌庶羞。祭于亡侄赠赞善大夫季明之灵曰：</text>
+    <text x="60" y="290">惟尔挺生。夙标幼德。宗庙瑚琏。阶庭兰玉。</text>
+    <text x="60" y="325">每慰人心。方期戬谷。何图逆贼间衅。称兵犯顺。</text>
+    <text x="60" y="360">尔父竭诚。常山作郡。余时受命。亦在平原。</text>
+    <text x="60" y="395">仁兄爱我。俾尔传言。尔既归止。爰开土门。</text>
+    <text x="60" y="430">土门既开。凶威大蹙。贼臣不救。孤城围逼。</text>
+    <text x="60" y="465">父陷子死。巢倾卵覆。天不悔祸。谁为荼毒。</text>
+    <text x="60" y="500">念尔遘残。百身何赎。呜呼哀哉。</text>
+    <text x="60" y="535">吾承天泽。移守河阳。旋进师旅。讨逆凶顽。</text>
+    <text x="60" y="570">惟尔不祀。亦及季良。祭侄增悲。心乱意慌。</text>
+    <text x="60" y="605">呜呼哀哉。尚飨。</text>
+  </g>
+  <rect x="50" y="630" width="700" height="1" fill="#d4af37" opacity="0.5"/>
+  <g font-family="'STKaiti', 'KaiTi', serif" font-size="16" fill="#555">
+    <text x="60" y="670">乾元元年，是戊戌年。九月初一庚午日，初三壬申日。</text>
+    <text x="60" y="700">第十三叔、银青光禄大夫、持节蒲州诸军事、蒲州刺史、</text>
+    <text x="60" y="730">上轻车都尉、丹阳县开国侯颜真卿，用清酒和各种食物，</text>
+    <text x="60" y="760">祭奠在已故侄子、追赠赞善大夫颜季明的灵前说：</text>
+    <text x="60" y="800">你幼时就品德出众，像宗庙里的瑚琏一样珍贵，像庭院里的兰玉一样美好。</text>
+    <text x="60" y="830">每次都让人欣慰。正期望你能够成就美好的前程，哪里料到逆贼安禄山阴谋作乱，</text>
+    <text x="60" y="860">兴兵造反。你父亲竭尽忠诚，在常山做太守。</text>
+  </g>
+</svg>

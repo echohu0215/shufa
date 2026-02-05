@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a574;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 墨字设计 -->
+  <g transform="translate(10, 15)">
+    <!-- 墨字主体 -->
+    <path d="M 15 30 L 15 25 Q 15 20 20 20 Q 25 20 25 25 L 25 35 Q 25 40 20 40 Q 15 40 15 35 Z" fill="url(#logoGradient)"/>
+    <path d="M 5 15 L 35 15 L 35 10 L 5 10 Z" fill="url(#logoGradient)"/>
+    <path d="M 8 40 L 12 40 L 12 45 L 8 45 Z" fill="url(#logoGradient)"/>
+    <path d="M 28 40 L 32 40 L 32 45 L 28 45 Z" fill="url(#logoGradient)"/>
+  </g>
+  
+  <!-- 韵字设计 -->
+  <g transform="translate(50, 15)">
+    <!-- 音字旁 -->
+    <path d="M 5 20 L 5 40 M 5 25 L 10 25 M 5 35 L 12 35" stroke="url(#logoGradient)" stroke-width="2" fill="none"/>
+    <circle cx="5" cy="15" r="2" fill="url(#logoGradient)"/>
+    
+    <!-- 云字旁 -->
+    <path d="M 20 15 Q 25 15 30 20 L 30 35 Q 25 40 20 40 Q 15 40 15 35 Q 15 25 20 15" fill="url(#logoGradient)" opacity="0.8"/>
+    <path d="M 15 30 L 35 30 M 22 15 L 22 40" stroke="url(#logoGradient)" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- 书法文字 -->
+  <text x="110" y="25" font-family="'STKaiti', 'KaiTi', serif" font-size="22" font-weight="bold" fill="url(#logoGradient)">
+    墨韵书法
+  </text>
+  
+  <!-- 英文副标题 -->
+  <text x="110" y="42" font-family="Arial, sans-serif" font-size="8" fill="#8b4513" opacity="0.7">
+    CALLIGRAPHY ART
+  </text>
+</svg>

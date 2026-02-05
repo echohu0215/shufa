@@ -1,0 +1,373 @@
+.home {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80vh;
+  padding: 4rem;
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text x="50" y="50" text-anchor="middle" font-size="40" opacity="0.03" fill="%23d4af37" font-family="serif">書</text></svg>') repeat;
+  background-size: 200px 200px;
+  animation: fadeIn 2s ease-in;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  color: #d4af37;
+  margin-bottom: 1rem;
+  font-family: 'STKaiti', 'KaiTi', serif;
+  letter-spacing: 0.3em;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #e0e0e0;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: #888;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.hero-buttons .btn {
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+}
+
+.hero-decoration {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+.brush-stroke {
+  font-size: 10rem;
+  color: #d4af37;
+  font-family: 'STKaiti', 'KaiTi', serif;
+  opacity: 0.15;
+  writing-mode: vertical-rl;
+  animation: scaleIn 1.2s ease-out 0.8s both;
+  filter: blur(1px);
+  transition: all 0.3s ease;
+}
+
+.brush-stroke:hover {
+  opacity: 0.3;
+  filter: blur(0);
+  transform: scale(1.05);
+}
+
+/* Introduction Section */
+.intro-section {
+  padding: 6rem 2rem;
+  text-align: center;
+  background: linear-gradient(180deg, #1a1a2e 0%, #0f0f1a 100%);
+}
+
+.intro-section h2 {
+  font-size: 2.5rem;
+  color: #d4af37;
+  margin-bottom: 3rem;
+  font-family: 'STKaiti', 'KaiTi', serif;
+}
+
+.script-types {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.script-card {
+  background: rgba(212, 175, 55, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 180px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+}
+
+.script-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.script-card:hover::before {
+  opacity: 1;
+}
+
+.script-card:hover {
+  transform: translateY(-12px) scale(1.05);
+  border-color: #d4af37;
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+}
+
+.script-char {
+  font-size: 3rem;
+  color: #d4af37;
+  font-family: 'STKaiti', 'KaiTi', serif;
+  margin-bottom: 1rem;
+  transition: transform 0.4s ease;
+}
+
+.script-card:hover .script-char {
+  transform: rotate(5deg) scale(1.1);
+}
+
+.script-card h3 {
+  color: #e0e0e0;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.script-card p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Featured Works Section */
+.featured-section {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, #0f0f1a 0%, #1a1a2e 100%);
+  text-align: center;
+}
+
+.featured-section h2 {
+  font-size: 2.5rem;
+  color: #d4af37;
+  margin-bottom: 3rem;
+  font-family: 'STKaiti', 'KaiTi', serif;
+}
+
+.featured-works {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.work-card {
+  background: rgba(212, 175, 55, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 250px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.work-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+  transition: left 0.6s ease;
+}
+
+.work-card:hover::before {
+  left: 100%;
+}
+
+.work-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  border-color: #d4af37;
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+}
+
+.work-preview {
+  width: 100%;
+  height: 180px;
+  background: rgba(212, 175, 55, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.work-card:hover .work-preview {
+  background: rgba(212, 175, 55, 0.15);
+}
+
+.work-char {
+  font-size: 4rem;
+  color: #d4af37;
+  font-family: 'STKaiti', 'KaiTi', serif;
+  transition: transform 0.4s ease;
+}
+
+.work-card:hover .work-char {
+  transform: scale(1.1);
+}
+
+.work-info h3 {
+  color: #e0e0e0;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.work-author {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.work-style {
+  color: #d4af37;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.8rem;
+  background: rgba(212, 175, 55, 0.2);
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.view-more {
+  display: inline-block;
+  margin-top: 2rem;
+  color: #d4af37;
+  font-size: 1.1rem;
+  text-decoration: none;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 0.2rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.view-more::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #b8860b;
+  transition: width 0.3s ease;
+}
+
+.view-more:hover {
+  color: #b8860b;
+  transform: translateX(5px);
+}
+
+.view-more:hover::after {
+  width: 100%;
+}
+
+/* Quote Section */
+.quote-section {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, #1a1a2e 0%, #0f0f1a 100%);
+  text-align: center;
+}
+
+.quote-section blockquote {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.quote-section p {
+  font-size: 1.8rem;
+  color: #d4af37;
+  font-style: italic;
+  line-height: 2;
+  margin-bottom: 1.5rem;
+  font-family: 'STKaiti', 'KaiTi', serif;
+}
+
+.quote-section footer {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .brush-stroke {
+    font-size: 5rem;
+    writing-mode: horizontal-tb;
+  }
+
+  .script-types,
+  .featured-works {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .script-card,
+  .work-card {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .quote-section p {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf8f5"/>
+      <stop offset="100%" style="stop-color:#f5ebe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="700" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" font-family="'STKaiti', 'KaiTi', serif" font-size="36" font-weight="bold" fill="#1a1a1a">寒食帖</text>
+  <text x="400" y="90" text-anchor="middle" font-family="'STKaiti', 'KaiTi', serif" font-size="18" fill="#666">苏轼 · 北宋 · 行书</text>
+  <g font-family="'STKaiti', 'KaiTi', serif" font-size="18" fill="#333">
+    <text x="60" y="140">自我来黄州，已过三寒食。年年欲惜春，春去不容惜。</text>
+    <text x="60" y="175">今年又苦雨，两月秋萧瑟。卧闻海棠花，泥污燕支雪。</text>
+    <text x="60" y="210">暗中偷负去，夜半真有力。何殊病少年，病起头已白。</text>
+    <text x="60" y="260">春江欲入户，雨势来不已。小屋如渔舟，濛濛水云里。</text>
+    <text x="60" y="295">空庖煮寒菜，破灶烧湿苇。那知是寒食，但见乌衔纸。</text>
+    <text x="60" y="330">君门深九重，坟墓在万里。也拟哭途穷，死灰吹不起。</text>
+  </g>
+  <rect x="50" y="360" width="700" height="1" fill="#d4af37" opacity="0.5"/>
+  <g font-family="'STKaiti', 'KaiTi', serif" font-size="16" fill="#555">
+    <text x="60" y="400">自从我来到黄州，已经过了三个寒食节。</text>
+    <text x="60" y="430">每年都想珍惜春天，但春天离去并不等人。</text>
+    <text x="60" y="460">今年又是阴雨连绵，两个月像秋天一样萧瑟。</text>
+    <text x="60" y="490">躺在床上听到海棠花凋落，像雪白的胭脂被泥污弄脏。</text>
+    <text x="60" y="520">暗中被人偷走，半夜真的很有力。这和生病的少年有什么不同，</text>
+    <text x="60" y="550">病好后头发已经白了。春水要涨进屋里，雨势一直不停。</text>
+    <text x="60" y="580">小屋像渔船一样，在水云里若隐若现。空荡荡的厨房煮着寒酸的菜，</text>
+    <text x="60" y="610">破旧的灶台烧着潮湿的芦苇。哪知道今天是寒食节，只看到乌鸦衔着纸钱。</text>
+    <text x="60" y="640">君王的门深达九重，坟墓在万里之外。</text>
+    <text x="60" y="670">也打算像阮籍那样哭到路尽头，但像死灰一样吹不起来了。</text>
+  </g>
+</svg>

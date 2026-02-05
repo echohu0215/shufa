@@ -1,0 +1,155 @@
+.masters {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0f0f1a 0%, #1a1a2e 100%);
+  padding-bottom: 4rem;
+}
+
+.masters-header {
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+}
+
+.masters-header h1 {
+  font-size: 3rem;
+  color: #d4af37;
+  margin-bottom: 1rem;
+  font-family: 'STKaiti', 'KaiTi', serif;
+  letter-spacing: 0.2em;
+}
+
+.masters-header p {
+  color: #888;
+  font-size: 1.2rem;
+}
+
+.masters-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.master-card {
+  display: flex;
+  gap: 2rem;
+  background: linear-gradient(135deg, #16213e 0%, #1a1a2e 100%);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  transition: all 0.3s ease;
+}
+
+.master-card:hover {
+  border-color: #d4af37;
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.15);
+}
+
+.master-avatar {
+  flex-shrink: 0;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.master-char {
+  font-size: 4rem;
+  color: #d4af37;
+  font-family: 'STKaiti', 'KaiTi', serif;
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.master-content {
+  flex: 1;
+}
+
+.master-header-info {
+  margin-bottom: 1rem;
+}
+
+.master-header-info h2 {
+  color: #e0e0e0;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-family: 'STKaiti', 'KaiTi', serif;
+}
+
+.master-tags {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.tag.dynasty {
+  background: rgba(100, 149, 237, 0.2);
+  color: #6495ed;
+}
+
+.tag.title {
+  background: rgba(212, 175, 55, 0.2);
+  color: #d4af37;
+}
+
+.master-description {
+  color: #aaa;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.master-works h4 {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.works-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.work-tag {
+  background: rgba(212, 175, 55, 0.1);
+  color: #b8860b;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+@media (max-width: 768px) {
+  .masters-header h1 {
+    font-size: 2rem;
+  }
+
+  .master-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .master-tags {
+    justify-content: center;
+  }
+
+  .works-list {
+    justify-content: center;
+  }
+
+  .master-description {
+    text-align: center;
+  }
+}

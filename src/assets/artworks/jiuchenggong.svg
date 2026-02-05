@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf8f5"/>
+      <stop offset="100%" style="stop-color:#f5ebe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" font-family="'STKaiti', 'KaiTi', serif" font-size="36" font-weight="bold" fill="#1a1a1a">九成宫醴泉铭</text>
+  <text x="400" y="90" text-anchor="middle" font-family="'STKaiti', 'KaiTi', serif" font-size="18" fill="#666">欧阳询 · 唐代 · 楷书</text>
+  <g font-family="'STKaiti', 'KaiTi', serif" font-size="18" fill="#333">
+    <text x="60" y="140">维贞观六年孟夏之月，皇帝避暑乎九成之宫，此则隋之仁寿宫也。</text>
+    <text x="60" y="175">冠山抗殿，绝壑为池，跨水架楹，分岩耸阙，高阁周建，长廊四起，</text>
+    <text x="60" y="210">栋宇胶葛，台榭参差。仰视则迢递百寻，下临则峥嵘千仞。</text>
+    <text x="60" y="245">珠璧交映，金碧相晖，照耀云霞，蔽亏日月。</text>
+    <text x="60" y="280">观其移山回涧，穷泰极侈，以人从欲，良足深尤。</text>
+    <text x="60" y="315">至于炎景流金，无郁蒸之气；微风徐动，有凄清之凉，</text>
+    <text x="60" y="350">信人天之一统，阴阳之别宫。</text>
+    <text x="60" y="395">中宵之览，有怀圣躬，感风露之疾，以兹降忧，</text>
+    <text x="60" y="430">不以天下万姓为念。爰命下臣，名其醴泉，乃为铭曰：</text>
+    <text x="60" y="475">惟皇抚运，奄一四海，千载膺期，万物斯睹。</text>
+    <text x="60" y="510">功高汤武，道高羲皇，垂衣而治，天下归往。</text>
+    <text x="60" y="545">无为而成，至德所被，其效如神。醴泉出涌，瑞应非虚，</text>
+    <text x="60" y="580">昔在文王，灵台是筑。今我圣主，亦在斯处，岂非天命，在此一隅。</text>
+    <text x="60" y="615">醴泉之出，其甘如怡，其清如冰。饮之者寿，食之者疾去，</text>
+    <text x="60" y="650">岂非神灵，鉴我皇德。铭石永传，与天无极。</text>
+  </g>
+  <rect x="50" y="680" width="700" height="1" fill="#d4af37" opacity="0.5"/>
+  <g font-family="'STKaiti', 'KaiTi', serif" font-size="16" fill="#555">
+    <text x="60" y="720">贞观六年四月，皇帝在九成宫避暑，这里就是隋朝的仁寿宫。</text>
+    <text x="60" y="750">依山建殿，截断深谷成为池沼，跨越水面架设楹柱，分开岩石耸立阙楼，</text>
+    <text x="60" y="780">高阁四周建造，长廊四面延伸，栋宇交错，台榭参差。</text>
+    <text x="60" y="810">抬头看则高远百寻，向下看则险峻千仞。珠玉交相辉映，金碧相互照耀，</text>
+    <text x="60" y="840">光芒直射云霞，遮蔽日月。看那移山回涧，穷尽奢华极尽奢侈，</text>
+    <text x="60" y="870">让人随顺欲望，实在足以深深责备。</text>
+    <text x="60" y="900">至于炎热流金的天气，没有郁闷蒸腾的空气；微风徐徐吹动，有凄清凉爽的感觉，</text>
+    <text x="60" y="930">这实在是人天的统一，阴阳的区别宫室。</text>
+    <text x="60" y="960">半夜的视察，心中挂念皇帝，感念风露的疾病，因此降下忧虑。</text>
+  </g>
+</svg>
