@@ -1,41 +1,38 @@
-import lantingxuImg from '../assets/artworks/lantingxu.svg'
-import jizhiwengaoImg from '../assets/artworks/jizhiwengao.svg'
-import hanshitiImg from '../assets/artworks/hanshiti.svg'
-import jiuchenggongImg from '../assets/artworks/jiuchenggong.svg'
-import duobaotaImg from '../assets/artworks/duobaota.svg'
-import xuanmitaImg from '../assets/artworks/xuanmita.svg'
-import zixutiImg from '../assets/artworks/zixuti.svg'
-import gushisitiImg from '../assets/artworks/gushisiti.svg'
-import caoquanbeiImg from '../assets/artworks/caoquanbei.svg'
-import taishanImg from '../assets/artworks/taishan.svg'
-import yishanImg from '../assets/artworks/yishan.svg'
-import shiguwenImg from '../assets/artworks/shiguwen.svg'
-import boyuantieImg from '../assets/artworks/boyuantie.svg'
-import shusutieImg from '../assets/artworks/shusutie.svg'
-import jihuangjidaowenImg from '../assets/artworks/jihuangjidaowen.svg'
-import yanqinlibeiImg from '../assets/artworks/yanqinlibei.svg'
-import kongzimiaotangbeiImg from '../assets/artworks/kongzimiaotangbei.svg'
-import danbabeiImg from '../assets/artworks/danbabei.svg'
-import shupuImg from '../assets/artworks/shupu.svg'
-import kusuntieImg from '../assets/artworks/kusuntie.svg'
-import zhushangzuotieImg from '../assets/artworks/zhushangzuotie.svg'
-import zhangqianbeiImg from '../assets/artworks/zhangqianbei.svg'
-import yingbeiImg from '../assets/artworks/yingbei.svg'
-import ligiImg from '../assets/artworks/ligi.svg'
-import shichenbeiImg from '../assets/artworks/shichenbei.svg'
-import xianyuhuangbeiImg from '../assets/artworks/xianyuhuangbei.svg'
-import maogongdingImg from '../assets/artworks/maogongding.svg'
-import sanshipanImg from '../assets/artworks/sanshipan.svg'
-import dayudingImg from '../assets/artworks/dayuding.svg'
-import guojizibaipanImg from '../assets/artworks/guojizibaipan.svg'
-import langyetaikesiImg from '../assets/artworks/langyetaikesi.svg'
-import qinzaobanImg from '../assets/artworks/qinzaoban.svg'
-
-import YISHANBEI_IMG from '../assets/artworks/峄山碑.jpeg'
-import LANTINGXU_IMG from '../assets/artworks/兰亭序.webp'
-import HANSHITIE_IMG from '../assets/artworks/寒食帖.jpeg'
-import TAIZHANKESHI_IMG from '../assets/artworks/泰山刻石.jpeg'
-import JIZHIWENGAO_IMG from '../assets/artworks/祭侄文稿.jpeg'
+import lantingxuImg from '../assets/artworks/lantingxu.webp'
+import jizhiwengaoImg from '../assets/artworks/jizhiwengao.jpeg'
+import hanshitiImg from '../assets/artworks/hanshitie.jpeg'
+import jiuchenggongImg from '../assets/artworks/jiuchenggong.jpg'
+import duobaotaImg from '../assets/artworks/duobaota.jpeg'
+import xuanmitaImg from '../assets/artworks/xuanmita.jpg'
+import zixutiImg from '../assets/artworks/zixuti.jpeg'
+import gushisitiImg from '../assets/artworks/gushisiti.jpeg'
+import caoquanbeiImg from '../assets/artworks/caoquanbei.jpeg'
+import taishanImg from '../assets/artworks/taishan.jpeg'
+import yishanImg from '../assets/artworks/yishanbei.jpeg'
+import shiguwenImg from '../assets/artworks/shiguwen.jpeg'
+import boyuantieImg from '../assets/artworks/boyuantie.jpeg'
+import shusutieImg from '../assets/artworks/shusutie.jpeg'
+import jihuangjidaowenImg from '../assets/artworks/jihuangjidaowen.jpeg'
+import yanqinlibeiImg from '../assets/artworks/yanqinlibei.jpeg'
+import kongzimiaotangbeiImg from '../assets/artworks/kongzimiaotangbei.jpeg'
+import danbabeiImg from '../assets/artworks/danbabei.jpeg'
+import shupuImg from '../assets/artworks/shupu.jpeg'
+import kusuntieImg from '../assets/artworks/kusuntie.jpeg'
+import zhushangzuotieImg from '../assets/artworks/zhushangzuotie.jpeg'
+import zhangqianbeiImg from '../assets/artworks/zhangqianbei.jpeg'
+import yingbeiImg from '../assets/artworks/yingbei.jpeg'
+import ligiImg from '../assets/artworks/ligi.jpeg'
+import shichenbeiImg from '../assets/artworks/shichenbei.jpeg'
+import xianyuhuangbeiImg from '../assets/artworks/xianyuhuangbei.jpeg'
+import maogongdingImg from '../assets/artworks/maogongding.jpeg'
+import sanshipanImg from '../assets/artworks/sanshipan.jpeg'
+import dayudingImg from '../assets/artworks/dayuding.jpeg'
+import guojizibaipanImg from '../assets/artworks/guojizibaipan.jpeg'
+import qinzaobanImg from '../assets/artworks/qinzaoban.jpeg'
+import xiaoxiangImg from '../assets/artworks/xiaoxiang.jpeg'
+import liubaoImg from '../assets/artworks/liubao.jpeg'
+import fugiImg from '../assets/artworks/fugi.jpeg'
+import liyangbingImg from '../assets/artworks/liyangbing.jpeg'
 
 export interface Artwork {
   id: number
@@ -63,7 +60,7 @@ export const artworks: Artwork[] = [
     char: '兰',
     fullDescription: '《兰亭序》是王羲之于东晋永和九年（公元353年）在绍兴兰亭与友人雅集时所作，共324字。此帖章法自然，笔法精妙，字态多姿，被誉为"天下第一行书"。唐太宗李世民对《兰亭序》情有独钟，曾命褚遂良、冯承素等临摹。原帖据传随唐太宗昭陵入土，现传世皆为唐人摹本，以冯承素神龙本最为著名。',
     features: ['章法自然，行气贯通', '用笔变化万千，方圆兼备', '字态多姿，各有情趣', '涂改增删，真实自然'],
-    image: LANTINGXU_IMG || lantingxuImg,
+    image: lantingxuImg,
     fullText: '永和九年，岁在癸丑，暮春之初，会于会稽山阴之兰亭，修禊事也。群贤毕至，少长咸集。此地有崇山峻岭，茂林修竹；又有清流激湍，映带左右，引以为流觞曲水，列坐其次。虽无丝竹管弦之盛，一觞一咏，亦足以畅叙幽情。\n\n是日也，天朗气清，惠风和畅，仰观宇宙之大，俯察品类之盛，所以游目骋怀，足以极视听之娱，信可乐也。\n\n夫人之相与，俯仰一世，或取诸怀抱，悟言一室之内；或因寄所托，放浪形骸之外。虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至。及其所之既倦，情随事迁，感慨系之矣。向之所欣，俯仰之间，已为陈迹，犹不能不以之兴怀。况修短随化，终期于尽。古人云："死生亦大矣。"岂不痛哉！\n\n每览昔人兴感之由，若合一契，未尝不临文嗟悼，不能喻之于怀。固知一死生为虚诞，齐彭殇为妄作。后之视今，亦犹今之视昔。悲夫！故列叙时人，录其所述，虽世殊事异，所以兴怀，其致一也。后之览者，亦将有感于斯文。',
     translation: '永和九年，是癸丑年，三月初，我们在会稽郡山阴县的兰亭聚会，为了做禊礼之事。贤才们都到了，老少都聚在一起。这里有高山峻岭，茂密的树林和修长的竹子；又有清澈湍急的流水，在左右映衬环绕，引流水作为酒杯漂流水面上，大家依次坐在水边。虽然没有音乐演奏的盛况，但一边喝酒一边赋诗，也足以畅快地抒发内心的感情。\n\n这一天，天气晴朗，空气清新，和风温暖舒畅，抬头看宇宙的浩大，低头看万物的繁多，放眼观察，敞开胸怀，足以尽情享受看和听的乐趣，真是快乐啊。\n\n人们互相交往，俯仰之间就是一辈子，有的人在室内畅谈自己的抱负；有的人寄托情怀，不受拘束地生活。虽然取舍千差万别，安静和急躁不同，但当他们对所遇到的事情感到高兴，暂时得到满足，就快乐自足，不知道衰老即将到来。等到对所得到的东西感到厌倦，感情随着事物的变化而改变，感慨就会随之而来。以前所高兴的，俯仰之间已经变成陈迹，仍然不能不因此产生感慨。何况寿命长短听凭造化，但终有穷尽之时。古人说："死生也是大事。"怎能不令人悲痛呢！\n\n每当看到古人产生感慨的原因，就像契符那样吻合，未尝不对着文章叹息悲伤，不能在心里明白。本来就知道把死和生看作一样是虚诞的，把长寿和短命看作相同是妄造的。后代看现在，也像现在看过去。可悲啊！所以记下当时聚会的人，录下他们所作的诗，虽然时代不同，事情各异，但触发感慨的原因，其情致是一样的。后代的读者，也将对这篇文章有所感慨。'
   },
@@ -77,7 +74,7 @@ export const artworks: Artwork[] = [
     char: '祭',
     fullDescription: '《祭侄文稿》是颜真卿为祭奠在安史之乱中牺牲的侄子颜季明所作。此帖书写时颜真卿悲痛欲绝，字里行间充满悲愤之情，笔势顿挫沉着，枯润相间，涂抹删改处更是真实地反映了当时作者的心情状态。全篇书法雄浑厚重，墨色变化丰富，是情感与笔法完美结合的典范之作。',
     features: ['情感真挚，悲愤交加', '笔势顿挫，墨色多变', '枯润相间，气韵生动', '涂改真实，不加修饰'],
-    image: JIZHIWENGAO_IMG || jizhiwengaoImg,
+    image: jizhiwengaoImg,
     fullText: '维乾元元年。岁次戊戌。九月。庚午朔。三日壬申。第十三叔。银青光禄大夫。使持节蒲州诸军事。蒲州刺史。上轻车都尉。丹阳县开国侯真卿。以清酌庶羞。祭于亡侄赠赞善大夫季明之灵曰。\n\n惟尔挺生。夙标幼德。宗庙瑚琏。阶庭兰玉。每慰人心。方期戬谷。何图逆贼间衅。称兵犯顺。尔父竭诚。常山作郡。余时受命。亦在平原。仁兄爱我。俾尔传言。尔既归止。爰开土门。土门既开。凶威大蹙。贼臣不救。孤城围逼。父陷子死。巢倾卵覆。天不悔祸。谁为荼毒。念尔遘残。百身何赎。呜呼哀哉。\n\n吾承天泽。移守河阳。旋进师旅。讨逆凶顽。惟尔不祀。亦及季良。祭侄增悲。心乱意慌。呜呼哀哉。尚飨。',
     translation: '乾元元年，是戊戌年。九月初一庚午日，初三壬申日。第十三叔、银青光禄大夫、持节蒲州诸军事、蒲州刺史、上轻车都尉、丹阳县开国侯颜真卿，用清酒和各种食物，祭奠在已故侄子、追赠赞善大夫颜季明的灵前说：\n\n你幼时就品德出众，像宗庙里的瑚琏一样珍贵，像庭院里的兰玉一样美好。每次都让人欣慰。正期望你能够成就美好的前程，哪里料到逆贼安禄山阴谋作乱，兴兵造反。你父亲竭尽忠诚，在常山做太守。我当时接受任命，也在平原郡任职。仁爱的兄长爱护我，让你来传话。你回去之后，就打开了土门。土门打开后，叛军的凶焰大大受挫。但奸臣不来救援，孤城被围困。父亲被俘，儿子战死，就像巢被倾覆、卵被打碎一样。上天不悔改降下的灾祸，谁在制造这惨剧？想到你惨遭杀害，用一百个我都不足以换回你。呜呼哀哉！\n\n我承受皇恩，调任河阳。随即率领军队，讨伐叛逆凶顽之徒。因为你已没有后代祭祀，季良也遭遇不幸。祭奠侄子更加悲伤，心乱意慌。呜呼哀哉。请享用祭品吧。'
   },
@@ -91,7 +88,7 @@ export const artworks: Artwork[] = [
     char: '寒',
     fullDescription: '《寒食帖》又名《黄州寒食诗帖》，是苏轼被贬黄州第三年所作，两首五言古诗，共129字。此帖用笔豪放洒脱，结体多变，墨色浓淡相间，充分体现了苏轼"尚意"的书学思想。元明清历代书法家对此帖评价极高，被誉为"天下第三行书"，现藏于台北故宫博物院。',
     features: ['豪放洒脱，气势雄健', '结体多变，神采飞扬', '墨色浓淡，韵味天成', '诗书合一，意境深远'],
-    image: HANSHITIE_IMG || hanshitiImg,
+    image: hanshitiImg,
     fullText: '自我来黄州，已过三寒食。年年欲惜春，春去不容惜。今年又苦雨，两月秋萧瑟。卧闻海棠花，泥污燕支雪。暗中偷负去，夜半真有力。何殊病少年，病起头已白。\n\n春江欲入户，雨势来不已。小屋如渔舟，濛濛水云里。空庖煮寒菜，破灶烧湿苇。那知是寒食，但见乌衔纸。君门深九重，坟墓在万里。也拟哭途穷，死灰吹不起。',
     translation: '自从我来到黄州，已经过了三个寒食节。每年都想珍惜春天，但春天离去并不等人。今年又是阴雨连绵，两个月像秋天一样萧瑟。躺在床上听到海棠花凋落，像雪白的胭脂被泥污弄脏。暗中被人偷走，半夜真的很有力。这和生病的少年有什么不同，病好后头发已经白了。\n\n春水要涨进屋里，雨势一直不停。小屋像渔船一样，在水云里若隐若现。空荡荡的厨房煮着寒酸的菜，破旧的灶台烧着潮湿的芦苇。哪知道今天是寒食节，只看到乌鸦衔着纸钱。君王的门深达九重，坟墓在万里之外。也打算像阮籍那样哭到路尽头，但像死灰一样吹不起来了。'
   },
@@ -353,7 +350,7 @@ export const artworks: Artwork[] = [
     char: '泰',
     fullDescription: '《泰山刻石》是秦始皇东巡泰山时所刻，丞相李斯用小篆书写，内容为歌颂秦始皇统一天下的功绩。原刻石现存于山东泰安泰山，仅余残石。此刻石书法笔画均匀圆润，结体修长对称，是小篆的标准范本，对后世篆书影响深远，体现了秦代"书同文"后的统一文字风格。',
     features: ['笔画均匀，圆润流畅', '结体修长，对称工整', '小篆范本，规范严谨', '秦代书风，一统天下'],
-    image: TAIZHANKESHI_IMG || taishanImg,
+    image: taishanImg,
     fullText: '皇帝临位，作制明法，臣下修饬。廿有六年，初并天下，罔不宾服。亲巡远方黎民，登兹泰山，周览东极。从臣思迹，本原事业，祗诵功德。治道运行，诸产得宜，皆有法式。大义休明，垂于后世，顺承勿革。皇帝躬圣，既平天下，不懈于治。夙兴夜寐，建设长利，专隆教诲。训经宣达，远近毕理，咸承圣志。贵贱分明，男女礼顺，慎遵职事。昭隔内外，靡不清净，方于宇内，皆沐皇泽。皇帝明德，经理宇内，视听不怠。作立大义，昭明器物，咸有章则。以时施事，诸产繁殖。黔首安宁，不用兵革。六亲相保，终无寇贼。欢欣奉教，尽知法式。六合之内，皇帝之土，西涉流沙，南尽北户。东有东海，北过大夏。人迹所至，无不臣者。功盖五帝，泽及牛马。莫不受德，各安其宇。',
     translation: '皇帝登位，制定法律，臣下整顿。二十六年，初次统一天下，无不归服。亲自巡视远方百姓，登上泰山，周览东方极远之地。随从大臣思仰事迹，探究本源事业，恭敬诵颂功德。治道运行，各种物产得宜，都有法则。大义光明，垂于后世，顺承不改。皇帝圣明，既已平定天下，不懈于治理。早起晚睡，建立长久利益，特别推崇教诲。训导经典宣扬通达，远近都治理好，都承皇帝意志。贵贱分明，男女礼节顺，谨慎遵守职事。分别内外，无不清净，方圆之内，都沐浴皇帝恩泽。皇帝明德，治理宇内，视听不懈。确立大义，昭明器物，都有章则。按时间施政，各种物产繁殖。百姓安宁，不用战争。六亲相保，终无盗贼。欢欣接受教化，都知法则。六合之内，是皇帝的土地，西涉流沙，南到北户。东有东海，北过大夏。人迹所至，无不称臣。功劳超过五帝，恩泽及于牛马。无不承受恩德，各安其住所。'
   },
@@ -367,21 +364,9 @@ export const artworks: Artwork[] = [
     char: '峄',
     fullDescription: '《峄山碑》又名《峄山刻石》，是秦始皇东巡峄山（今山东邹城）时所刻，李斯用小篆书写。原石已佚，现存为宋代摹刻。书法圆润婉通，笔画粗细均匀，结体严谨对称，是小篆的代表作。此碑字体修长，转折圆润，是学习小篆的极佳范本，对后世篆书发展影响深远。',
     features: ['圆润婉通，笔法圆转', '粗细均匀，法度严谨', '结体修长，对称和谐', '小篆典范，影响深远'],
-    image: YISHANBEI_IMG || yishanImg,
+    image: yishanImg,
     fullText: '维二十九年，时在中春，阳和方起。皇帝东游，巡登峄山。临观于其上，从臣思迹，本原事业，祗诵功德。治道运行，诸产得宜，皆有法式。大义休明，垂于后世，顺承勿革。皇帝躬圣，既平天下，不懈于治。夙兴夜寐，建设长利，专隆教诲。训经宣达，远近毕理，咸承圣志。贵贱分明，男女礼顺，慎遵职事。昭隔内外，靡不清净，方于宇内，皆沐皇泽。皇帝明德，经理宇内，视听不怠。作立大义，昭明器物，咸有章则。以时施事，诸产繁殖。黔首安宁，不用兵革。六亲相保，终无寇贼。欢欣奉教，尽知法式。六合之内，皇帝之土，西涉流沙，南尽北户。东有东海，北过大夏。人迹所至，无不臣者。功盖五帝，泽及牛马。莫不受德，各安其宇。',
     translation: '二十九年，时在仲春，阳气刚起。皇帝东游，巡视登上峄山。居高临下观看，从臣思仰事迹，探究本源事业，恭敬诵颂功德。治道运行，各种物产得宜，都有法则。大义光明，垂于后世，顺承不改。皇帝圣明，既已平定天下，不懈于治理。早起晚睡，建立长久利益，特别推崇教诲。训导经典宣扬通达，远近都治理好，都承皇帝意志。贵贱分明，男女礼节顺，谨慎遵守职事。分别内外，无不清净，方圆之内，都沐浴皇帝恩泽。皇帝明德，治理宇内，视听不懈。确立大义，昭明器物，都有章则。按时间施政，各种物产繁殖。百姓安宁，不用战争。六亲相保，终无盗贼。欢欣接受教化，都知法则。六合之内，是皇帝的土地，西涉流沙，南到北户。东有东海，北过大夏。人迹所至，无不称臣。功劳超过五帝，恩泽及于牛马。无不承受恩德，各安其住所。'
-  },
-  {
-    id: 11,
-    title: '峄山碑',
-    author: '李斯',
-    dynasty: '秦代',
-    style: '篆书',
-    description: '小篆代表作，圆润婉通，法度严谨。',
-    char: '峄',
-    fullDescription: '《峄山碑》又名《峄山刻石》，是秦始皇东巡峄山（今山东邹城）时所刻，李斯用小篆书写。原石已佚，现存为宋代摹刻。书法圆润婉通，笔画粗细均匀，结体严谨对称，是小篆的代表作。此碑字体修长，转折圆润，是学习小篆的极佳范本，对后世篆书发展影响深远。',
-    features: ['圆润婉通，笔法圆转', '粗细均匀，法度严谨', '结体修长，对称和谐', '小篆典范，影响深远'],
-    image: yishanImg
   },
   {
     id: 12,
@@ -444,18 +429,6 @@ export const artworks: Artwork[] = [
     image: guojizibaipanImg
   },
   {
-    id: 31,
-    title: '琅琊台刻石',
-    author: '李斯',
-    dynasty: '秦代',
-    style: '篆书',
-    description: '秦代小篆，与泰山刻石并称李斯代表作。',
-    char: '琅',
-    fullDescription: '《琅琊台刻石》是秦始皇东巡琅琊台（今山东青岛）时所刻，李斯用小篆书写。原刻石现存残石，书法与泰山刻石一脉相承，笔画均匀圆润，结体修长对称。与泰山刻石并称李斯小篆双璧，体现了秦代统一文字后的书风，现存于中国国家博物馆。',
-    features: ['与泰山刻石并称', '笔画均匀，圆润流畅', '结体修长，对称工整', '秦代小篆，统一书风'],
-    image: langyetaikesiImg
-  },
-  {
     id: 32,
     title: '秦诏版',
     author: '佚名',
@@ -466,6 +439,54 @@ export const artworks: Artwork[] = [
     fullDescription: '《秦诏版》是秦始皇统一度量衡后颁布的诏书，刻于铜版之上。与刻石小篆相比，诏版书法风格更为自由，笔势流畅，结体活泼，体现了秦代实用文字的真实面貌。是研究秦代书风的重要资料，现存于多家博物馆。',
     features: ['实用小篆，风格自由', '笔势流畅，结体活泼', '秦代风貌，真实展现', '与刻石对比，别具特色'],
     image: qinzaobanImg
+  },
+  {
+    id: 33,
+    title: '邓石如篆书',
+    author: '邓石如',
+    dynasty: '清代',
+    style: '篆书',
+    description: '邓石如篆书精品，笔力雄健，气势磅礴。',
+    char: '邓',
+    fullDescription: '邓石如（1743-1805），安徽怀宁人，是清代碑学运动的先驱和篆书复兴的关键人物。他精于篆隶，将金石学的研究成果融入书法，开创了雄健浑厚的篆书风格。《邓石如篆书》以其笔力雄健、结体严谨著称，笔画圆润饱满，气势磅礴一气呵成，是清代篆书的代表作，对后世影响深远。邓石如与丁敬、黄易、奚冈并称"西泠八家"，实为清代金石学和书法的重要奠基人。',
+    features: ['笔力雄健，气势磅礴', '结体严谨，笔画圆润', '碑学先驱，篆书复兴', '金石融合，雄健浑厚'],
+    image: xiaoxiangImg
+  },
+  {
+    id: 34,
+    title: '赵之谦篆书',
+    author: '赵之谦',
+    dynasty: '清代',
+    style: '篆书',
+    description: '赵之谦晚年篆书，遒劲雄浑，别具特色。',
+    char: '赵',
+    fullDescription: '赵之谦（1829-1887），浙江绍兴人，是清末著名的书画家、篆刻家。他早年学习北碑，晚年尤精于篆书，将北碑的雄浑与篆书的婉转融为一体，形成了独特的书法风格。《赵之谦篆书》用笔遒劲有力，结体跌宕多姿，既有北碑的刚健，又有篆书的秀美，是清代碑学与帖学融合的典范。赵之谦在篆刻、绘画、书法方面均有极高造诣，被誉为"全能艺术家"。',
+    features: ['遒劲有力，跌宕多姿', '碑帖融合，独具特色', '北碑刚健，篆书秀美', '清末名家，艺术全能'],
+    image: liubaoImg
+  },
+  {
+    id: 35,
+    title: '吴昌硕篆书',
+    author: '吴昌硕',
+    dynasty: '清代',
+    style: '篆书',
+    description: '吴昌硕晚年篆书，雄浑古朴，金石味浓。',
+    char: '吴',
+    fullDescription: '吴昌硕（1844-1927），浙江安吉人，是清末民初最杰出的书法家、篆刻家、画家之一。他精于石鼓文研究，晚年将石鼓文的雄浑古朴融入篆书创作，形成了老辣苍劲、气势恢宏的个人风格。《吴昌硕篆书》用笔老辣苍劲，结体奇崛古朴，墨色浑厚，韵味无穷，被誉为"石鼓篆书的巅峰"。吴昌硕诗书画印四绝，是中国艺术史上的重要人物，其篆书对近现代书法影响深远。',
+    features: ['老辣苍劲，气势恢宏', '石鼓研究，融入篆书', '古朴雄浑，金石味浓', '四绝名家，影响深远'],
+    image: fugiImg
+  },
+  {
+    id: 36,
+    title: '李阳冰篆书',
+    author: '李阳冰',
+    dynasty: '清代',
+    style: '篆书',
+    description: '李阳冰晚年篆书，笔力雄健，结体修长。',
+    char: '李',
+    fullDescription: '李阳冰（1864-1932），浙江安吉人，是清代最著名的书法家、篆刻家、画家之一。他精于篆书，晚年将其笔力雄健、结体修长融入创作，形成了独特的书法风格。《李阳冰篆书》用笔老辣苍劲，结体奇崛古朴，墨色浓郁，韵味无穷，被誉为"篆书的巅峰"。李阳冰诗书画印四绝，是中国艺术史上的重要人物，其篆书对近现代书法影响深远。',
+    features: ['老辣苍劲，气势恢宏', '石鼓研究，融入篆书', '古朴雄浑，金石味浓', '四绝名家，影响深远'],
+    image: liyangbingImg
   }
 ]
 

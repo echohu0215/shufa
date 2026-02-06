@@ -26,13 +26,6 @@ export default function ArtworkDetail() {
           </div>
           <div className="detail-image">
             <img src={work.image} alt={work.title} />
-            {/* {work.image ? (<img src={work.image} alt={work.title} />) : (
-              <svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
-                <rect width="100%" height="100%" fill="#faf8f5"/>
-                <text font-family="'STKaiti', 'KaiTi', serif" font-size="24" fill="#1a1a1a">{work.fullText}</text>
-                <text x="50%" y="70%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#666">峄山碑 - 李斯</text>
-              </svg>
-            )} */}
           </div>
         </div>
 
