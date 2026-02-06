@@ -23,7 +23,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© 2024 墨韵书法. 保留所有权利.</p>
+        <p>© 2026 墨韵书法. 保留所有权利.</p>
       </div>
     </footer>
   )
