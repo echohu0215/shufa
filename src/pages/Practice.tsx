@@ -392,23 +392,25 @@ export default function Practice() {
                         className="record-thumbnail"
                       />
                     </div>
-                    <div className="record-info">
-                      <div className="record-character">{record.character}</div>
-                      <div className="record-date">{formatDate(record.timestamp)}</div>
-                    </div>
-                    <div className="record-actions">
-                      <button 
-                        className="btn-load" 
-                        onClick={() => loadRecord(record)}
-                      >
-                        加载
-                      </button>
-                      <button 
-                        className="btn-delete" 
-                        onClick={() => deleteRecord(record.id)}
-                      >
-                        删除
-                      </button>
+                    <div className="record-right">
+                      <div className="record-info">
+                        <div className="record-character">{record.character}</div>
+                        <div className="record-date">{formatDate(record.timestamp)}</div>
+                      </div>
+                      <div className="record-actions">
+                        <button 
+                          className="btn-load" 
+                          onClick={() => loadRecord(record)}
+                        >
+                          加载
+                        </button>
+                        <button 
+                          className="btn-delete" 
+                          onClick={() => deleteRecord(record.id)}
+                        >
+                          删除
+                        </button>
+                      </div>
                     </div>
                   </div>
                 ))}
