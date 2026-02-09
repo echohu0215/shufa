@@ -185,24 +185,173 @@
 }
 
 @media (max-width: 768px) {
+  .artwork-detail {
+    padding: 20px 15px;
+  }
+
+  .back-link {
+    margin-bottom: 20px;
+    font-size: 1rem;
+  }
+
   .detail-container {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .detail-preview {
+    padding: 40px;
+    border-radius: 12px;
   }
 
   .detail-char {
-    font-size: 120px;
+    font-size: 100px;
+  }
+
+  .detail-image {
+    padding: 12px;
+    margin-top: 20px;
+  }
+
+  .detail-info {
+    padding: 24px;
+    border-radius: 12px;
+  }
+
+  .detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
   }
 
   .detail-header h1 {
     font-size: 1.8rem;
   }
 
+  .detail-style {
+    font-size: 0.9rem;
+    padding: 6px 16px;
+  }
+
   .detail-meta {
     flex-direction: column;
-    gap: 20px;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .detail-section {
+    margin-bottom: 24px;
+  }
+
+  .detail-section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    padding-left: 12px;
+  }
+
+  .detail-description {
+    font-size: 1rem;
+  }
+
+  .detail-full-description {
+    font-size: 0.95rem;
   }
 
   .detail-features {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .detail-features li {
+    font-size: 0.9rem;
+    padding: 10px 12px;
+  }
+
+  .detail-fulltext {
+    font-size: 0.95rem;
+    padding: 16px;
+  }
+
+  .detail-translation {
+    font-size: 0.9rem;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .artwork-detail {
+    padding: 15px 10px;
+  }
+
+  .back-link {
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+  }
+
+  .detail-preview {
+    padding: 30px;
+  }
+
+  .detail-char {
+    font-size: 80px;
+  }
+
+  .detail-info {
+    padding: 18px;
+  }
+
+  .detail-header {
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+
+  .detail-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .detail-style {
+    font-size: 0.85rem;
+    padding: 5px 12px;
+  }
+
+  .detail-meta {
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .detail-section {
+    margin-bottom: 20px;
+  }
+
+  .detail-section h2 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+
+  .detail-description {
+    font-size: 0.95rem;
+  }
+
+  .detail-full-description {
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+
+  .detail-features li {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+
+  .detail-fulltext {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+
+  .detail-translation {
+    font-size: 0.85rem;
+    padding: 12px;
   }
 }

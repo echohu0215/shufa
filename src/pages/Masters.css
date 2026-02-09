@@ -38,7 +38,9 @@
   border-radius: 12px;
   padding: 2rem;
   border: 1px solid rgba(212, 175, 55, 0.2);
-  transition: all 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transform: translateZ(0);
+  backface-visibility: hidden;
 }
 
 .master-card:hover {
@@ -56,6 +58,7 @@
   background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
   border-radius: 8px;
   border: 1px solid rgba(212, 175, 55, 0.3);
+  transform: translateZ(0);
 }
 
 .master-char {
@@ -131,14 +134,42 @@
 }
 
 @media (max-width: 768px) {
+  .masters-header {
+    padding: 3rem 1rem 1.5rem;
+  }
+
   .masters-header h1 {
     font-size: 2rem;
+  }
+
+  .masters-header p {
+    font-size: 1rem;
+  }
+
+  .masters-grid {
+    padding: 1rem;
+    gap: 1rem;
   }
 
   .master-card {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .master-avatar {
+    width: 100px;
+    height: 100px;
+  }
+
+  .master-char {
+    font-size: 3rem;
+  }
+
+  .master-header-info h2 {
+    font-size: 1.3rem;
   }
 
   .master-tags {
@@ -151,5 +182,64 @@
 
   .master-description {
     text-align: center;
+    font-size: 0.95rem;
+  }
+
+  .master-works h4 {
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .masters-header {
+    padding: 2.5rem 0.75rem 1rem;
+  }
+
+  .masters-header h1 {
+    font-size: 1.6rem;
+    letter-spacing: 0.1em;
+  }
+
+  .masters-grid {
+    padding: 0.75rem;
+  }
+
+  .master-card {
+    padding: 1.25rem;
+    gap: 0.75rem;
+  }
+
+  .master-avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .master-char {
+    font-size: 2.5rem;
+  }
+
+  .master-header-info h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .tag {
+    font-size: 0.8rem;
+    padding: 0.2rem 0.5rem;
+  }
+
+  .master-description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  .master-works h4 {
+    font-size: 0.85rem;
+  }
+
+  .work-tag {
+    font-size: 0.8rem;
+    padding: 0.2rem 0.5rem;
   }
 }
