@@ -179,9 +179,40 @@ export default function Practice() {
     setHistoryIndex(0)
   }, [guideChar, showGuide, drawGuideLines, drawGuideChar])
 
+  const getCoords = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
+    const canvas = canvasRef.current
+    if (!canvas) return { x: 0, y: 0 }
+
+    const rect = canvas.getBoundingClientRect()
+    let x, y
+
+    if ('touches' in e) {
+      x = e.touches[0].clientX - rect.left
+      y = e.touches[0].clientY - rect.top
+    } else {
+      x = e.clientX - rect.left
+      y = e.clientY - rect.top
+    }
+
+    return {
+      x: x * (canvas.width / rect.width),
+      y: y * (canvas.height / rect.height)
+    }
+  }
+
   const startDrawing = (e: React.MouseEvent<HTMLCanvasElement> | React.TouchEvent<HTMLCanvasElement>) => {
     setIsDrawing(true)
-    draw(e)
+
+    const canvas = canvasRef.current
+    if (!canvas) return
+
+    const ctx = canvas.getContext('2d')
+    if (!ctx) return
+
+    const { x, y } = getCoords(e)
+
+    ctx.beginPath()
+    ctx.moveTo(x, y)
   }
 
   const stopDrawing = () => {
@@ -202,22 +233,8 @@ export default function Practice() {
     const ctx = canvas.getContext('2d')
     if (!ctx) return
 
-    const rect = canvas.getBoundingClientRect()
-    let x, y
+    const { x, y } = getCoords(e)
 
-    if ('touches' in e) {
-      x = e.touches[0].clientX - rect.left
-      y = e.touches[0].clientY - rect.top
-    } else {
-      x = e.clientX - rect.left
-      y = e.clientY - rect.top
-    }
-
-    // Scale coordinates
-    x = x * (canvas.width / rect.width)
-    y = y * (canvas.height / rect.height)
-
-    // Apply brush settings
     applyBrushSettings(ctx)
 
     ctx.lineTo(x, y)
@@ -225,7 +242,6 @@ export default function Practice() {
     ctx.beginPath()
     ctx.moveTo(x, y)
 
-    // Save to history periodically to avoid memory issues
     if (Math.random() < 0.05) {
       saveToHistory()
     }
